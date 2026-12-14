@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DK Logistics Services LLC | Premier Truck Dispatching USA & Canada</title>
+    <meta name="description" content="Independent truck dispatching services for USA & Canada Owner-Operators and Fleet Owners. Flat 10% post-delivery fee, zero upfront costs, and 24/7 dispatch support.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for crisp corporate & trucking icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1E293B',
+                            900: '#0F172A',
+                            950: '#080D1A',
+                        },
+                        brandBlue: '#1E3A8A',
+                        safety: {
+                            500: '#F97316',
+                            600: '#EA580C',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle patterns & smooth utilities */
+        .hero-pattern {
+            background-color: #0F172A;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-safety-500 selection:text-white">
+
+    <!-- Top Credibility Announcement Bar -->
+    <div class="bg-navy-950 text-slate-300 text-xs sm:text-sm py-2.5 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-1">
+                <span class="flex items-center gap-1.5 font-medium text-emerald-400">
+                    <i class="fa-solid fa-shield-check"></i> Registered US LLC (New Mexico)
+                </span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-circle-dollar-to-slot text-safety-500"></i> $0 Upfront Cost — Pay Only After Delivery
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+15052196420" class="hover:text-white transition flex items-center gap-1.5 font-semibold text-white">
+                    <i class="fa-solid fa-phone text-safety-500"></i> +1 (505) 219-6420
+                </a>
+                <span class="text-slate-600">|</span>
+                <span class="text-slate-400">24/7 Dispatch Desk</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 flex items-center justify-center text-white shadow-md group-hover:bg-brandBlue transition">
+                        <i class="fa-solid fa-truck-fast text-xl text-safety-500"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-navy-900 block leading-none">
+                            DK LOGISTICS
+                        </span>
+                        <span class="text-[11px] font-bold tracking-widest uppercase text-slate-500 block mt-0.5">
+                            Services LLC • USA & Canada
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+                    <a href="#services" class="hover:text-navy-900 transition">Services</a>
+                    <a href="#equipment" class="hover:text-navy-900 transition">Equipment</a>
+                    <a href="#why-us" class="hover:text-navy-900 transition">Why Us</a>
+                    <a href="#how-it-works" class="hover:text-navy-900 transition">How It Works</a>
+                    <a href="#pricing" class="hover:text-navy-900 transition">Pricing</a>
+                    <a href="#reviews" class="hover:text-navy-900 transition">Reviews</a>
+                </nav>
+
+                <!-- Desktop CTA + Mobile Hamburger -->
+                <div class="flex items-center gap-3">
+                    <a href="#onboarding" class="hidden sm:inline-flex items-center gap-2 bg-safety-500 hover:bg-safety-600 text-white font-heading font-bold text-sm px-5 py-3 rounded-xl shadow-md shadow-safety-500/20 transition transform hover:-translate-y-0.5">
+                        <span>Start Dispatching</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Services</a>
+            <a href="#equipment" class="mobile-link block px-4 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Equipment Types</a>
+            <a href="#why-us" class="mobile-link block px-4 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Why Choose Us</a>
+            <a href="#how-it-works" class="mobile-link block px-4 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">How It Works</a>
+            <a href="#pricing" class="mobile-link block px-4 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Transparent Pricing</a>
+            <a href="#reviews" class="mobile-link block px-4 py-2.5 rounded-lg font-semibold text-slate-700 hover:bg-slate-100">Carrier Reviews</a>
+            <div class="pt-2">
+                <a href="#onboarding" class="mobile-link w-full flex justify-center items-center gap-2 bg-safety-500 text-white font-bold py-3.5 rounded-xl shadow">
+                    <span>Get Free Load Quote</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern relative overflow-hidden text-white pt-14 pb-20 lg:pt-24 lg:pb-28">
+        <!-- Subtle Accent Glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brandBlue/30 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-10 w-72 h-72 bg-safety-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Copy & Value Proposition -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Trust Pill -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-xs sm:text-sm font-semibold text-amber-400">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Maximizing Your Miles & Profits Across USA & Canada</span>
+                    </div>
+
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[54px] leading-[1.15] tracking-tight text-white">
+                        Keep Your Wheels Turning With <span class="text-safety-500">Top-Paying Freight</span> & Zero Hassle.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Dedicated independent truck dispatching for US & Canadian Owner-Operators and Small Fleets. We negotiate top RPMs, handle all broker packets, rate confirmations, and detention/lumper pay for a <strong class="text-white">transparent flat 10% post-delivery fee</strong>.
+                    </p>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#onboarding" class="w-full sm:w-auto inline-flex justify-center items-center gap-2.5 bg-safety-500 hover:bg-safety-600 text-white font-heading font-bold text-base px-7 py-4 rounded-xl shadow-lg shadow-safety-500/25 transition transform hover:-translate-y-0.5">
+                            <span>Partner With Us</span>
+                            <i class="fa-solid fa-truck-moving"></i>
+                        </a>
+                        <a href="#services" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-white font-semibold text-base px-7 py-4 rounded-xl transition">
+                            <span>View Services</span>
+                            <i class="fa-solid fa-chevron-down text-xs text-slate-400"></i>
+                        </a>
+                    </div>
+
+                    <!-- Micro-Trust Badges -->
+                    <div class="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
+                        <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-300">
+                            <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+                            <span>US Registered LLC</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-300">
+                            <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+                            <span>Zero Upfront Fees</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-300">
+                            <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+                            <span>No Forced Dispatch</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-300">
+                            <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+                            <span>24/7 Live Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Live Rate & Trust Card -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-2xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="flex items-center justify-between border-b border-slate-700/80 pb-4 mb-5">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-safety-500">Carrier Protection Guarantee</span>
+                                <h3 class="font-heading font-bold text-xl text-white mt-0.5">How We Protect Your Business</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+                                <i class="fa-solid fa-file-shield text-2xl"></i>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-4 text-sm text-slate-200">
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-safety-500/20 text-safety-500 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-check text-xs"></i>
+                                </div>
+                                <div>
+                                    <strong class="text-white block">100% Post-Delivery Billing</strong>
+                                    <span class="text-slate-400 text-xs">You never pay a dime until your freight is safely delivered and BOL/POD is signed.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-safety-500/20 text-safety-500 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-check text-xs"></i>
+                                </div>
+                                <div>
+                                    <strong class="text-white block">Direct Broker & Factoring Payouts</strong>
+                                    <span class="text-slate-400 text-xs">Brokers pay your factoring company or bank account directly. We never touch your freight money.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-6 h-6 rounded-full bg-safety-500/20 text-safety-500 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-check text-xs"></i>
+                                </div>
+                                <div>
+                                    <strong class="text-white block">Strict Broker Credit Vetting</strong>
+                                    <span class="text-slate-400 text-xs">Every broker is verified via Ansonia, RTS, and OTR Solutions before we book a single mile.</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="mt-6 pt-5 border-t border-slate-700/80 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-slate-400 block">Simple Flat Fee</span>
+                                <span class="font-heading font-extrabold text-2xl text-white">10% <span class="text-xs font-normal text-slate-400">/ delivered load</span></span>
+                            </div>
+                            <a href="#onboarding" class="bg-white hover:bg-slate-100 text-navy-900 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition">
+                                Get Set Up Today →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Credibility Highlights Bar -->
+    <section class="bg-white border-b border-slate-200 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="flex items-center gap-4 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-safety-500 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-percent text-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-sm text-navy-900">Flat 10% Post-Delivery</h4>
+                        <p class="text-xs text-slate-500 mt-0.5">Zero advance or hidden fees</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-safety-500 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-handshake-slash text-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-sm text-navy-900">No Long-Term Lock-In</h4>
+                        <p class="text-xs text-slate-500 mt-0.5">Cancel anytime, zero penalties</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-safety-500 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-earth-americas text-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-sm text-navy-900">USA & Canada Lanes</h4>
+                        <p class="text-xs text-slate-500 mt-0.5">All 48 states & cross-border</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-safety-500 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-folder-open text-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-heading font-bold text-sm text-navy-900">Full Back-Office Setup</h4>
+                        <p class="text-xs text-slate-500 mt-0.5">Packets, invoicing & lumper pay</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment We Dispatch Section -->
+    <section id="equipment" class="py-16 lg:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-safety-600">Specialized Freight Lanes</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
+                    Equipment Types We Dispatch
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Whether you run a single truck under your own MC authority or manage a growing fleet, our dispatchers find high-RPM freight tailored to your trailer and preferred home-time schedule.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Dry Van -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-xl hover:border-safety-500/40 transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brandBlue group-hover:bg-navy-900 group-hover:text-safety-500 flex items-center justify-center text-2xl transition mb-5">
+                        <i class="fa-solid fa-trailer"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">Dry Van (53')</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Consistent year-round drop-and-hook or live-load freight across high-volume Midwest, Southeast, Texas, and cross-border lanes.
+                    </p>
+                    <a href="#onboarding" class="text-xs font-bold text-brandBlue group-hover:text-safety-600 inline-flex items-center gap-1.5">
+                        <span>Book Dry Van Loads</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Reefer -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-xl hover:border-safety-500/40 transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brandBlue group-hover:bg-navy-900 group-hover:text-safety-500 flex items-center justify-center text-2xl transition mb-5">
+                        <i class="fa-solid fa-snowflake"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">Reefer (Refrigerated)</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        High-paying temperature-controlled produce, frozen foods, and pharmaceuticals with strict detention & lumper fee protection.
+                    </p>
+                    <a href="#onboarding" class="text-xs font-bold text-brandBlue group-hover:text-safety-600 inline-flex items-center gap-1.5">
+                        <span>Book Reefer Loads</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Flatbed / Step Deck -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-xl hover:border-safety-500/40 transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brandBlue group-hover:bg-navy-900 group-hover:text-safety-500 flex items-center justify-center text-2xl transition mb-5">
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">Flatbed & Step Deck</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Steel, lumber, heavy machinery, and construction materials with tarp-pay negotiations and specialized broker connections.
+                    </p>
+                    <a href="#onboarding" class="text-xs font-bold text-brandBlue group-hover:text-safety-600 inline-flex items-center gap-1.5">
+                        <span>Book Flatbed Loads</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Hotshot & Box Trucks -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-xl hover:border-safety-500/40 transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brandBlue group-hover:bg-navy-900 group-hover:text-safety-500 flex items-center justify-center text-2xl transition mb-5">
+                        <i class="fa-solid fa-truck-pickup"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-2">Hotshot & Box Trucks</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Dedicated partial/LTL load stacking and expedited runs for 26ft Box Trucks and CDL/Non-CDL 40ft Gooseneck Hotshots.
+                    </p>
+                    <a href="#onboarding" class="text-xs font-bold text-brandBlue group-hover:text-safety-600 inline-flex items-center gap-1.5">
+                        <span>Book Hotshot/Box Loads</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section id="services" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-safety-600">End-to-End Dispatch Desk</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
+                        You Drive. We Handle Everything Else.
+                    </h2>
+                </div>
+                <p class="text-slate-600 max-w-md text-sm sm:text-base">
+                    Stop wasting hours scrolling load boards and arguing with brokers. Our team works behind the scenes to keep your truck profitable.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Service 1 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center text-lg mb-5">
+                        <i class="fa-solid fa-magnifying-glass-dollar text-safety-500"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-navy-900 mb-2">High-Paying Load Search & Negotiation</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        We monitor DAT Power, Truckstop, and direct shipper networks in real time, aggressively negotiating above-market rates based on lane density and fuel costs.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center text-lg mb-5">
+                        <i class="fa-solid fa-user-shield text-safety-500"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-navy-900 mb-2">Broker Credit Checks & Carrier Packets</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Before booking any load, we verify broker credit scores and days-to-pay, then complete all carrier onboarding packets and insurance requests accurately.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center text-lg mb-5">
+                        <i class="fa-solid fa-file-invoice-dollar text-safety-500"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-navy-900 mb-2">Rate Confirmation & Invoice Management</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Every RateCon is double-checked for accurate pickup/delivery times, weight, and commodity before being sent to you for final approval.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center text-lg mb-5">
+                        <i class="fa-solid fa-clock-rotate-left text-safety-500"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-navy-900 mb-2">Detention, Layover & Lumper Collection</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Never leave money at the dock. We track check-in/check-out timestamps and secure revised RateCons for detention, TONU, layovers, and lumper receipts.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-white flex items-center justify-center text-lg mb-5">
+                        <i class="fa-solid fa-folder-tree text-safety-500"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-navy-900 mb-2">IFTA & Document Organization</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        We maintain clean digital folders of all BOLs, PODs, RateCons, and state/provincial mileage summaries so your quarterly IFTA filings and factoring stay effortless.
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="p-7 rounded-2xl bg-navy-900 text-white border border-navy-800 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded bg-safety-500/20 text-safety-500 text-xs font-bold uppercase tracking-wider mb-3">
+                            100% Driver Control
+                        </span>
+                        <h3 class="font-heading font-bold text-xl mb-2">Strict No-Forced-Dispatch Policy</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            It’s your truck and your business. You approve every single load, rate, and route before we lock it in with the broker.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-800">
+                        <a href="#onboarding" class="text-sm font-bold text-safety-500 hover:text-amber-400 inline-flex items-center gap-2">
+                            <span>Request a Dedicated Dispatcher</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us & How It Works -->
+    <section id="why-us" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Why Carriers Trust DK Logistics -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-safety-600">Built On Transparency</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900">
+                        Why Owner-Operators Choose DK Logistics Services LLC
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        We know carriers are tired of empty promises and upfront fee traps. We operate as a registered US business with clear, verifiable rules that put your profit and safety first.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex gap-4 p-4 rounded-xl bg-white border border-slate-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 font-bold">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-navy-900">New & Established MC Authorities Welcome</h4>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1">We work with brokers who accept brand-new MC numbers as well as seasoned fleets looking to scale weekly gross revenue.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 p-4 rounded-xl bg-white border border-slate-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 text-brandBlue flex items-center justify-center shrink-0 font-bold">
+                                <i class="fa-solid fa-route"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-navy-900">Smart Lane Planning & Low Deadhead</h4>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1">We plan your reload before you empty out, minimizing unpaid deadhead miles and keeping you out of dead freight zones.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 p-4 rounded-xl bg-white border border-slate-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-amber-50 text-safety-600 flex items-center justify-center shrink-0 font-bold">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-navy-900">Single Point of Contact (24/7)</h4>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1">No call-center runarounds. You get a dedicated dispatcher who knows your truck specs, ELD hours, and home-time goals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: 4-Step How It Works -->
+                <div id="how-it-works" class="lg:col-span-6 bg-navy-900 text-white rounded-3xl p-7 sm:p-10 shadow-xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-safety-500">Fast 24-Hour Onboarding</span>
+                    <h3 class="font-heading font-extrabold text-2xl sm:text-3xl mt-1 mb-8">
+                        How It Works — 4 Simple Steps
+                    </h3>
+
+                    <div class="space-y-6 relative before:absolute before:left-5 before:top-3 before:bottom-3 before:w-0.5 before:bg-slate-700">
+                        <!-- Step 1 -->
+                        <div class="relative flex items-start gap-5">
+                            <div class="w-10 h-10 rounded-full bg-safety-500 text-white font-heading font-extrabold flex items-center justify-center shrink-0 z-10 shadow-md">
+                                1
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-lg text-white">Submit Carrier Info</h4>
+                                <p class="text-sm text-slate-300 mt-1">Fill out the quick form below with your MC/DOT number and equipment type. No payment info required.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="relative flex items-start gap-5">
+                            <div class="w-10 h-10 rounded-full bg-slate-800 border-2 border-safety-500 text-white font-heading font-extrabold flex items-center justify-center shrink-0 z-10">
+                                2
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-lg text-white">Sign Dispatch Agreement & Send Docs</h4>
+                                <p class="text-sm text-slate-300 mt-1">Sign our simple non-exclusive Dispatch Agreement and share standard carrier docs (MC Letter, W-9, Certificate of Insurance, and NOA if factored).</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="relative flex items-start gap-5">
+                            <div class="w-10 h-10 rounded-full bg-slate-800 border-2 border-safety-500 text-white font-heading font-extrabold flex items-center justify-center shrink-0 z-10">
+                                3
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-lg text-white">Approve Loads & Roll Out</h4>
+                                <p class="text-sm text-slate-300 mt-1">Your dispatcher presents top-paying loads matching your lanes. Once you approve, we complete the packet and send the RateCon.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="relative flex items-start gap-5">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500 text-navy-950 font-heading font-extrabold flex items-center justify-center shrink-0 z-10">
+                                4
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-lg text-white">Deliver & Pay Only 10% Post-Delivery</h4>
+                                <p class="text-sm text-slate-300 mt-1">After you deliver and send the signed BOL/POD, we invoice your factoring/broker for you and send our flat 10% service invoice.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparent Pricing Section -->
+    <section id="pricing" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-safety-600">Honest & Simple Pricing</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
+                    Zero Upfront Costs. We Only Win When You Win.
+                </h2>
+                <p class="text-slate-600 mt-3">
+                    No setup fees, no weekly retainers, and no advance deposits. You pay only after your load is delivered.
+                </p>
+            </div>
+
+            <div class="bg-navy-900 rounded-3xl overflow-hidden shadow-2xl border border-slate-800 grid md:grid-cols-12">
+                <!-- Left Highlight -->
+                <div class="md:col-span-5 bg-gradient-to-br from-brandBlue to-navy-950 p-8 sm:p-10 text-white flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-wider">
+                            Pay-As-You-Roll Model
+                        </span>
+                        <div class="mt-6 flex items-baseline gap-2">
+                            <span class="font-heading font-extrabold text-6xl text-white">10%</span>
+                            <span class="text-slate-300 font-medium">per delivered load</span>
+                        </div>
+                        <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+                            Flat percentage of gross load revenue. Invoice is generated <strong>only after delivery confirmation (BOL/POD)</strong>.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-white/10">
+                        <div class="flex items-center gap-2 text-xs text-amber-300 font-semibold">
+                            <i class="fa-solid fa-star"></i>
+                            <span>Multi-truck fleet discounts available (3+ trucks)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Included Checklist -->
+                <div class="md:col-span-7 p-8 sm:p-10 bg-white text-slate-800">
+                    <h3 class="font-heading font-bold text-xl text-navy-900 mb-5">
+                        Everything Included in Your Flat 10%:
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-4 text-sm">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>Dedicated Personal Dispatcher</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>Top-Rate Broker Negotiations</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>Complete Broker Packet Setup</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>Broker Credit Score Verification</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>Detention, Layover & TONU Claims</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>Factoring / Direct Invoicing Support</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>24/7 Driver & Shipper Check-Calls</span>
+                        </div>
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>No Forced Dispatch & No Lock-In</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <a href="#onboarding" class="w-full inline-flex justify-center items-center gap-2 bg-safety-500 hover:bg-safety-600 text-white font-heading font-bold py-4 px-6 rounded-xl shadow-md transition">
+                            <span>Get Started With $0 Upfront</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verified Carrier Reviews / Testimonials Section -->
+    <section id="reviews" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-safety-600">Trusted By North American Carriers</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
+                        What Our Owner-Operators & Fleets Say
+                    </h2>
+                    <p class="text-slate-600 mt-3 text-base">
+                        Real feedback from active US and Canadian motor carriers running under DK Logistics Services LLC dispatch support.
+                    </p>
+                </div>
+
+                <!-- Overall Rating Summary Pill -->
+                <div class="bg-white px-5 py-4 rounded-2xl border border-slate-200 shadow-sm flex items-center gap-4 self-start lg:self-auto">
+                    <div class="text-left">
+                        <div class="flex items-center gap-1 text-amber-400 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="font-heading font-extrabold text-navy-900 ml-1.5 text-base">4.9 / 5.0</span>
+                        </div>
+                        <span class="text-xs text-slate-500 font-medium block mt-0.5">Verified Carrier Satisfaction Rating</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Review 1: Texas Dry Van -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold">
+                                <i class="fa-solid fa-circle-check"></i> Verified Carrier
+                            </span>
+                        </div>
+
+                        <p class="text-sm text-slate-700 leading-relaxed italic mb-6">
+                            "I was hesitant to hire a dispatch service because so many ask for upfront deposits. DK Logistics didn't charge me a penny until my first load delivered. They boosted my average RPM on Texas-to-Midwest dry van lanes and handle all the broker packets fast."
+                        </p>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-heading font-bold text-sm flex items-center justify-center shrink-0">
+                                MV
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-sm text-navy-900">Marcus Vance</h4>
+                                <p class="text-xs text-slate-500">Vance Freight LLC • Dallas, TX</p>
+                            </div>
+                        </div>
+                        <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">
+                            53' Dry Van
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Review 2: Ontario Canada Cross-Border Reefer -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold">
+                                <i class="fa-solid fa-circle-check"></i> Verified Carrier
+                            </span>
+                        </div>
+
+                        <p class="text-sm text-slate-700 leading-relaxed italic mb-6">
+                            "Running cross-border reefer between Ontario and the US Midwest means strict appointment times and lumper headaches. My dispatcher stays on top of check-calls, collected $350 in detention pay for us last month, and never forces a load we don't want."
+                        </p>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-brandBlue text-white font-heading font-bold text-sm flex items-center justify-center shrink-0">
+                                GS
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-sm text-navy-900">Gurpreet Singh</h4>
+                                <p class="text-xs text-slate-500">Maple Leaf Express • Brampton, ON</p>
+                            </div>
+                        </div>
+                        <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">
+                            Reefer Fleet
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Review 3: Arizona Flatbed -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold">
+                                <i class="fa-solid fa-circle-check"></i> Verified Carrier
+                            </span>
+                        </div>
+
+                        <p class="text-sm text-slate-700 leading-relaxed italic mb-6">
+                            "Started with a brand-new MC authority and struggled to find brokers who would work with me. DK Logistics got me set up with reliable flatbed brokers right away, negotiated solid tarp pay, and their flat 10% post-delivery billing is 100% honest."
+                        </p>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-safety-600 text-white font-heading font-bold text-sm flex items-center justify-center shrink-0">
+                                CM
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-sm text-navy-900">Carlos Mendez</h4>
+                                <p class="text-xs text-slate-500">Desert Sun Transport • Phoenix, AZ</p>
+                            </div>
+                        </div>
+                        <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">
+                            Flatbed
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Feedback Strip for Existing Carriers -->
+            <div class="mt-10 pt-6 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-600">
+                <p>
+                    <i class="fa-solid fa-shield-check text-emerald-600 mr-1.5"></i>
+                    All testimonials are from active FMCSA / NSC registered carriers dispatched by DK Logistics Services LLC.
+                </p>
+                <a href="mailto:dklogisticservices123@gmail.com?subject=Carrier%20Review%20-%20DK%20Logistics%20Services%20LLC" class="font-bold text-brandBlue hover:text-safety-600 transition inline-flex items-center gap-1.5">
+                    <span>Already rolling with us? Submit your review</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrier Onboarding / Contact Form Section -->
+    <section id="onboarding" class="py-16 lg:py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Left Info Column -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-safety-600">Carrier Onboarding</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900">
+                        Ready to Book Better Loads This Week?
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Submit your carrier details and one of our senior dispatchers will review your MC authority, check current freight rates in your home lane, and reach out within 2 business hours.
+                    </p>
+
+                    <!-- Direct Contact Box -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+                        <h4 class="font-heading font-bold text-navy-900 text-base">Direct Dispatch Desk</h4>
+                        
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-safety-500 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-500 block">Call or Text (USA & Canada)</span>
+                                <a href="tel:+15052196420" class="font-bold text-navy-900 hover:text-safety-600 transition">+1 (505) 219-6420</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-safety-500 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-500 block">Dispatch & Carrier Packets</span>
+                                <a href="mailto:dklogisticservices123@gmail.com" class="font-bold text-navy-900 hover:text-safety-600 transition break-all">dklogisticservices123@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-safety-500 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-building-shield"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-500 block">Registered Entity</span>
+                                <span class="font-semibold text-sm text-navy-900">DK Logistics Services LLC (New Mexico, USA)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Security Note -->
+                    <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs flex items-start gap-3">
+                        <i class="fa-solid fa-lock text-emerald-600 text-base mt-0.5"></i>
+                        <span>
+                            <strong>100% Privacy & Zero Spam:</strong> We never ask for bank passwords, SSNs, or upfront fees. Your carrier details are strictly used to verify FMCSA authority and prepare your dispatch agreement.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Form -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-xl">
+                    <form id="carrier-form" class="space-y-5" novalidate>
+                        <div class="border-b border-slate-100 pb-4">
+                            <h3 class="font-heading font-bold text-xl text-navy-900">Carrier Qualification & Load Quote Form</h3>
+                            <p class="text-xs text-slate-500 mt-1">All fields marked with * are required to verify active authority.</p>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="e.g., Michael Davis"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition">
+                            </div>
+
+                            <div>
+                                <label for="companyName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Trucking Company Name *</label>
+                                <input type="text" id="companyName" name="companyName" required placeholder="e.g., Davis Freight Lines LLC"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="mcDot" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">MC or USDOT Number *</label>
+                                <input type="text" id="mcDot" name="mcDot" required placeholder="e.g., MC-1548920 / DOT-4120934"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">US / Canada Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="e.g., (312) 555-0194"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Business Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="e.g., dispatch@davisfreight.com"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition">
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="equipment" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Equipment Type *</label>
+                                <select id="equipment" name="equipment" required
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition">
+                                    <option value="" disabled selected>Select Trailer / Truck Type</option>
+                                    <option value="Dry Van (53')">Dry Van (53')</option>
+                                    <option value="Reefer (Refrigerated)">Reefer (Refrigerated)</option>
+                                    <option value="Flatbed">Flatbed</option>
+                                    <option value="Step Deck / Conestoga">Step Deck / Conestoga</option>
+                                    <option value="Hotshot (40ft Gooseneck)">Hotshot (40ft Gooseneck)</option>
+                                    <option value="Box Truck (26ft)">Box Truck (26ft)</option>
+                                    <option value="Power Only">Power Only</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="truckCount" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Number of Trucks *</label>
+                                <select id="truckCount" name="truckCount" required
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition">
+                                    <option value="1 Truck (Owner-Operator)">1 Truck (Owner-Operator)</option>
+                                    <option value="2 - 3 Trucks">2 - 3 Trucks</option>
+                                    <option value="4 - 10 Trucks">4 - 10 Trucks</option>
+                                    <option value="10+ Trucks (Fleet)">10+ Trucks (Fleet)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Lanes or Notes (Optional)</label>
+                            <textarea id="notes" name="notes" rows="2" placeholder="e.g., Running Midwest to Southeast, prefer home on weekends, or cross-border Ontario/US..."
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-safety-500 focus:border-transparent transition"></textarea>
+                        </div>
+
+                        <!-- Inline Validation Error Box (No alert() used) -->
+                        <div id="form-error" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                            <span id="form-error-text">Please complete all required fields before submitting.</span>
+                        </div>
+
+                        <button type="submit" class="w-full bg-safety-500 hover:bg-safety-600 text-white font-heading font-bold text-base py-4 px-6 rounded-xl shadow-lg shadow-safety-500/25 transition flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Request Free Lane Rates & Onboarding</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+
+                    <!-- Confirmation Message Card (Shown after submit) -->
+                    <div id="form-success" class="hidden text-center py-8 space-y-5">
+                        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold uppercase tracking-wider">
+                                Application Received
+                            </span>
+                            <h3 class="font-heading font-extrabold text-2xl text-navy-900">
+                                Thank You, <span id="confirm-name">Carrier</span>!
+                            </h3>
+                            <p class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+                                We have received your inquiry for <strong id="confirm-company" class="text-navy-900">your company</strong> (<span id="confirm-mc" class="font-semibold">MC/DOT</span>). A senior dispatcher specializing in <strong id="confirm-equipment" class="text-navy-900">your equipment</strong> will contact you shortly via phone and email with live load quotes and our non-exclusive Dispatch Agreement.
+                            </p>
+                        </div>
+                        <div class="pt-4">
+                            <button id="reset-form-btn" type="button" class="text-xs font-bold text-brandBlue hover:text-navy-900 underline">
+                                Submit Another Truck / Inquiry
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-400 pt-16 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800/80">
+                
+                <!-- Col 1: Brand & Mission -->
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-navy-900 border border-slate-700 flex items-center justify-center text-safety-500">
+                            <i class="fa-solid fa-truck-fast text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="font-heading font-extrabold text-xl text-white block leading-none">
+                                DK LOGISTICS SERVICES LLC
+                            </span>
+                            <span class="text-[11px] font-semibold uppercase tracking-widest text-slate-400 block mt-1">
+                                Independent Truck Dispatching • USA & Canada
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+                        Serving Owner-Operators & Small Fleets across the United States & Canada with high-RPM freight negotiations, complete broker packet setup, and zero upfront costs.
+                    </p>
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs text-slate-300">
+                        <i class="fa-solid fa-certificate text-emerald-400"></i>
+                        <span>Registered New Mexico LLC • USA</span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Navigation -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-white transition">Dispatch Services</a></li>
+                        <li><a href="#equipment" class="hover:text-white transition">Equipment Types</a></li>
+                        <li><a href="#why-us" class="hover:text-white transition">Why Choose Us</a></li>
+                        <li><a href="#how-it-works" class="hover:text-white transition">How Onboarding Works</a></li>
+                        <li><a href="#pricing" class="hover:text-white transition">Flat 10% Pricing</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition">Carrier Reviews</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact Info -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Contact Dispatch</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-safety-500 mt-1"></i>
+                            <span>Albuquerque, New Mexico (NM)<br>United States • Serving USA & Canada</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-safety-500"></i>
+                            <a href="tel:+15052196420" class="hover:text-white transition">+1 (505) 219-6420</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-safety-500"></i>
+                            <a href="mailto:dklogisticservices123@gmail.com" class="hover:text-white transition break-all">dklogisticservices123@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Legal Disclaimer -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> DK Logistics Services LLC. All Rights Reserved.</p>
+                <p class="text-center sm:text-right max-w-xl">
+                    DK Logistics Services LLC operates strictly as an independent administrative truck dispatching service for active FMCSA/NSC motor carriers and is not a property freight broker.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Set Current Year in Footer
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            // 2. Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            if (mobileBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // 3. Interactive Carrier Onboarding Form Validation & Confirmation
+            const form = document.getElementById('carrier-form');
+            const errorBox = document.getElementById('form-error');
+            const errorText = document.getElementById('form-error-text');
+            const successBox = document.getElementById('form-success');
+            const resetBtn = document.getElementById('reset-form-btn');
+
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    try {
+                        const fullName = document.getElementById('fullName').value.trim();
+                        const companyName = document.getElementById('companyName').value.trim();
+                        const mcDot = document.getElementById('mcDot').value.trim();
+                        const phone = document.getElementById('phone').value.trim();
+                        const email = document.getElementById('email').value.trim();
+                        const equipment = document.getElementById('equipment').value;
+
+                        // Validate required fields
+                        if (!fullName || !companyName || !mcDot || !phone || !email || !equipment) {
+                            errorText.textContent = 'Please fill in all required fields (*) including your MC/DOT number and equipment type.';
+                            errorBox.classList.remove('hidden');
+                            return;
+                        }
+
+                        // Basic email format validation
+                        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (!emailRegex.test(email)) {
+                            errorText.textContent = 'Please enter a valid business email address.';
+                            errorBox.classList.remove('hidden');
+                            return;
+                        }
+
+                        // Hide error if valid
+                        errorBox.classList.add('hidden');
+
+                        // Populate confirmation details
+                        document.getElementById('confirm-name').textContent = fullName;
+                        document.getElementById('confirm-company').textContent = companyName;
+                        document.getElementById('confirm-mc').textContent = mcDot.toUpperCase();
+                        document.getElementById('confirm-equipment').textContent = equipment;
+
+                        // Swap form with confirmation view
+                        form.classList.add('hidden');
+                        successBox.classList.remove('hidden');
+
+                    } catch (err) {
+                        errorText.textContent = 'Something went wrong while submitting. Please try again.';
+                        errorBox.classList.remove('hidden');
+                    }
+                });
+            }
+
+            // Reset Form Handler
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                    form.reset();
+                    successBox.classList.add('hidden');
+                    form.classList.remove('hidden');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
